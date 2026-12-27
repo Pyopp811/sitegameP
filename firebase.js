@@ -15,22 +15,33 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
 window.addEventListener("DOMContentLoaded", () => {
-  const signupBtn = document.querySelector(".signup-btn") || document.querySelector("button[type='submit']") || document.querySelector("button");
+  const signupBtn = document.getElementById("signUpButton");
 
-  if (!signupBtn) return;
+  if (signupBtn) {
+    signupBtn.addEventListener("click", async (e) => {
+      e.preventDefault();
 
-  signupBtn.addEventListener("click", async (e) => {
-    e.preventDefault();
+      const email = document.getElementById("inputEmail").value;
+      const password = document.getElementById("inputPass").value;
 
-    const inputs = document.querySelectorAll("input");
-    const email = inputs[1]?.value;
-    const password = inputs[2]?.value;
+      try {
+        await createUserWithEmailAndPassword(auth, email, password);
+        window.location.href = "index.html";
+      } catch (error) {
+        console.error(error);
+      }
+    });
+  }
 
-    try {
-      await createUserWithEmailAndPassword(auth, email, password);
-      window.location.href = "index.html";
-    } catch (error) {
-      console.error(error);
-    }
-  });
+  const logBtn = document.getElementById("log-tit");
+  const signUpCard = document.getElementById("signUpCard");
+  const loginCard = document.getElementById("loginCard");
+
+  if (logBtn && signUpCard && loginCard) {
+    logBtn.addEventListener("click", () => {
+      console.log('ldkkde')
+      signUpCard.style.display = "none";
+      loginCard.style.display = "flex";
+    });
+  }
 });
