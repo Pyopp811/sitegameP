@@ -1,0 +1,255 @@
+* {
+    -webkit-tap-highlight-color: transparent; 
+    outline: none; 
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+:root {
+	--font-clr: #381169;
+	--card-clr: #CC9AED;
+	--ad-clr: #783BB2;
+	--ad-clr2: #8B4BC1;
+	--border: 2px solid #381169; 
+	--btn-clr: #E5B7F4;
+	--active-btn: #bb81e2;
+	--input-clr: #f1d7fa;
+}
+
+body {
+	background-image: url('background.png');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+
+	color: var(--font-clr);
+	font-family: 'Jersey 15', sans-serif;
+	font-size: 18px;
+
+	padding: 0 40px;
+}
+
+main {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	gap: 50px;
+}
+
+.sign-up-card, .login-card {
+	border: var(--border);
+	border-radius: 20px;
+	background-color: var(--card-clr);
+	padding: 40px 50px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	box-sizing: border-box;
+}
+
+.login-card {
+	display: none;
+}
+
+.sign-up-card {
+	width: 400px;
+	max-width: 500px;
+}
+
+.card-name {
+	font-size: 30px;
+}
+
+.inside-1 {
+	display: flex;
+	flex-direction: column;
+	gap: 7px;
+	padding: 30px 10px 20px;
+}
+
+.inside-2 {
+	display: flex;
+	flex-direction: column;
+	gap: 7px;
+	padding: 30px 10px 5px;
+}
+
+input {
+	padding: 10px 15px;
+	border-radius: 10px;
+	outline: none;
+	outline-offset: 0;
+	border: 2px solid var(--ad-clr);
+	background-color: var(--input-clr);
+	color: var(--ad-clr);
+	width: 250px;
+	margin: 0;
+	padding-left: 50px;
+}
+
+input::placeholder {
+	opacity: 1;
+	color: var(--ad-clr2);
+}
+
+input:invalid:not(:placeholder-shown) {
+	border-color: #FA4B7F;
+}
+
+.wrapper img {
+	position: absolute;
+	z-index: 1;
+	left: 15px !important;
+	margin-right: -20px;
+}
+
+.wrapper {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+}
+
+.letter {
+	width: 25px;
+	height: auto;
+}
+
+.img {
+	width: 20px;
+	height: auto;
+}
+
+.vis-img {
+	width: 22px;
+	height: auto;
+	margin-left: 193px;
+	cursor: pointer;
+}
+
+.btn {
+	padding: 10px 40px;
+	width: 220px;
+	border-radius: 10px;
+	border: none;
+	background-color: var(--font-clr);
+	font-family: 'Jersey 15', sans-serif;
+	font-size: 20px;
+	color: var(--btn-clr);
+	margin-bottom: 10px;
+
+	cursor: pointer;
+	transition: transform 0.2s;
+	box-shadow: -7px 15px 50px 0px rgba(34, 60, 80, 0.3);
+}
+
+.btn:active {
+	transform: scale(0.9);
+	box-shadow: none;
+}
+
+.log-tit {
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.log-tit:active {
+	text-decoration: none;
+}
+
+.divider {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.divider span {
+	flex: 1;
+	height: 2px;
+	width: 80px;
+	background-color: var(--ad-clr);
+}
+
+.divider p {
+	margin: 0;
+}
+
+.btn-wrapper img {
+	width: 23px;
+	height: auto;
+
+	position: absolute;
+	left: 20px;
+	top: 42px;
+	z-index: 1;
+}
+
+.google-btn {
+	padding: 18px 40px;
+	display: flex;
+	padding-left: 55px;
+	padding-right: 15px;
+	width: 210px;
+
+	border-radius: 10px;
+	border: var(--ad-clr2);
+	background-color: #f1d7fa;
+	font-family: 'Jersey 15', sans-serif;
+	font-size: 16px;
+	color: var(--ad-clr);
+	cursor: pointer;
+	transition: transform 0.2s;
+	box-shadow: -7px 15px 50px 0px rgba(34, 60, 80, 0.3);
+}
+
+.buttons {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	position: relative;
+}
+
+.btn-2 {
+	padding: 10px 40px;
+	width: 220px;
+	border-radius: 10px;
+	border: none;
+	background-color: var(--font-clr);
+	font-family: 'Jersey 15', sans-serif;
+	font-size: 20px;
+	color: var(--btn-clr);
+	display: block;
+	margin: 0 auto;
+
+	cursor: pointer;
+	transition: transform 0.2s;
+	box-shadow: -7px 15px 50px 0px rgba(34, 60, 80, 0.3);
+}
+
+.btn-2:active {
+	transform: scale(0.9);
+	box-shadow: none;
+}
+
+.forgot-pass {
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.forgot-pass:active {
+	text-decoration: none;
+}
+
+@media(max-width: 768px) {
+	.sign-up-card, .login-card {
+		padding: 20px;
+	}
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Jost:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet"> 
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="signin.css">
+        <title>Mochi.sign in</title>
+
+    </head>
+
+    <body>
+
+        <main>
+
+            <div class="sign-up-card" id="signUpCard">
+
+                <div class="card-name">Registration</div>
+                <div class="inside-1">
+                    <p>Username</p>
+                    <div class="wrapper">
+                        <img src="rghhrgb-Photoroom.png" class="img">
+                        <input type="text" id="inputName" placeholder="Made up a name..." required minlength="4" maxlength="20">
+                    </div>
+                    <p>Email</p>
+                    <div class="wrapper">
+                        <img src="Безыkldffklй-Photoroom.png" class="letter">
+                        <input type="email" id="inputEmail" placeholder="Enter your email..." required>
+                    </div>
+                    <p>Password</p>
+                    <div class="wrapper">
+                        <img src="hwduhuwdй-Photoroom.png" class="img">
+                        <input type="password" id="inputPass" placeholder="Made up a password..." required minlength="6" maxlength="10">
+                    </div>
+                    <p>Repeat your password</p>
+                    <div class="wrapper">
+                        <img src="hwduhuwdй-Photoroom.png" class="img">
+                        <input type="password" id="inputPassRepeat" placeholder="Enter your password..." required minlength="6" maxlength="10">
+                    </div>
+                </div>
+                <button type="submit" class="btn" id="signUpButton">Sign up</button>
+                <div class="title">Already have an account? <span class="log-tit">Login</span></div>
+            </div>
+
+            <div class="login-card" id="loginCard">
+
+                <div class="card-name">Login</div>
+                <div class="inside-2">
+                    <p>Email or username</p>
+                    <div class="wrapper">
+                        <img src="rghhrgb-Photoroom.png" class="img">
+                        <input type="text" id="input2EU" placeholder="Enter your username..." required>
+                    </div>
+                    <p>Password</p>
+                    <div class="wrapper">
+                        <img src="hwduhuwdй-Photoroom.png" class="img">
+                        <input type="password" id="input2Pass" placeholder="Enter a password..." required minlength="6" maxlength="10">
+                        <img src="jsfhkjhjdfksй-Photoroom.png" class="vis-img">
+                    </div>
+                    <button type="submit" class="btn-2">Log in</button>
+                </div>
+                <div class="buttons">
+                    <div class="divider">
+                        <span></span>
+                        <p>or</p>
+                        <span></span>
+                    </div>
+                    <div class="btn-wrapper">
+                        <img src="изображение_2026-12-25_144738146-Photoroom.png">
+                        <button class="google-btn">Continue with Google</button>
+                    </div>
+                    <div class="forgot-pass" id="forgotPass">Forgot your password?</div>
+                </div>
+
+            </div>
+
+        </main>
+
+        <script type="module" src="./firebase.js"></script>
+
+    </body>
+</html>
